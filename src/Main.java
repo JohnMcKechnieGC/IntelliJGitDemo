@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+        // An updated version
         // Create a test customer
         Customer john = new Customer(0.1);
 
